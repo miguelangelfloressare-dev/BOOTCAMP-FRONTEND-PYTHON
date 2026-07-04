@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Tabla básica</h2>
+
+    <!-- <tr>  es la fila y <th> es la columna th es para cabecerar para negrita y td es para el contenido-->
+    <table border>
+        <tr>  
+            <th>fila 1, celda 1</th>
+            <th>fila 1, celda 2</th>
+            <th>fila 1, celda 3</th>
+        </tr>
+
+        <tr>
+            <td>fila 2, celda 1</td>
+            <td>fila 2, celda 2</td>
+            <td>fila 2, celda 3</td>
+        </tr>
+
+        <tr>
+            <td>fila 3, celda 1</td>
+            <td>fila 3, celda 2</td>
+            <td>fila 3, celda 3</td>
+        </tr>
+        
+    </table>
+
+    <h3>Tabla avanzada y semántica</h3>
+    <table border>
+      <thead>
+        <tr>  
+            <th>fila 1, celda 1</th>
+            <th>fila 1, celda 2</th>
+            <th>fila 1, celda 3</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+            <td>fila 2, celda 1</td>
+            <td>fila 2, celda 2</td>
+            <td>fila 2, celda 3</td>
+        </tr>
+
+        <tr>
+            <td>fila 3, celda 1</td>
+            <td>fila 3, celda 2</td>
+            <td>fila 3, celda 3</td>
+        </tr>
+      </tbody>  
+
+      <tfoot>
+        <tr>
+            <td>fila 4,celda 1</td>
+            <td>fila 4,celda 2</td>
+            <td>fila 4,celda 3</td>
+        </tr>
+
+        <!-- colspan es para unir 2 columnas en una fila -->
+        <tr>
+            <td colspan="2">TOTAL</td>
+            <td>S/ 999.55</td>
+        </tr>
+
+          <!-- rowspan es para unir 2 filas en una columna -->
+        <tr>
+            <td colspan="2">fila a, Celda 1</td>
+            <td rowspan="2">fila b, Celda 2</td>
+
+        </tr>
+
+        <tr>
+            <td colspan="2">fila c, celda3</td>
+        </tr>
+
+      </tfoot>
+
+    </table>
+    
+</body>
+</html>
